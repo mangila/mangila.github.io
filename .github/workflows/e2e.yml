@@ -29,7 +29,7 @@ jobs:
 
       - name: Cypress run
         # https://github.com/cypress-io/github-action
-        uses: cypress-io/github-action@c541a95ea92d9239347a2355f2e895cd4b3f8060 # 7.4.6
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # 7.4.11
         with:
           working-directory: ./site
           config: video=false
